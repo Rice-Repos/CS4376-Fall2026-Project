@@ -1,2 +1,2 @@
-# CS4376-Fall2026-SampleText
+# CS4376-Fall2026-Project
 Repo for class.
