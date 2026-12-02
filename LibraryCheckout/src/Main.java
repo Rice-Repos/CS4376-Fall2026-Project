@@ -2,9 +2,10 @@ import java.util.*;
 
 class ValidateUserClass {
     public static boolean checkValid(String s){
-        return s.equalsIgnoreCase("123");
+        return s.equalsIgnoreCase("123");   //returns true if password matches
     }
 }
+
 public class Main {
     public static void main(String[] args) {
 
@@ -14,11 +15,11 @@ public class Main {
         System.out.println("Hello and welcome!");
         do {
             System.out.println("please enter your name...");
-            String inputName = myScan.nextLine();
+            String inputName = myScan.nextLine(); //stores the username input
             System.out.println("please enter your password...");
-            String inputPass = myScan.nextLine();
+            String inputPass = myScan.nextLine(); //stores the password input
 
-            if(ValidateUserClass.checkValid(inputPass)){
+            if(ValidateUserClass.checkValid(inputPass)){    //user validation loop
                 userFlag = true;
                 System.out.printf("Thank you, %s!", inputName);
             }
