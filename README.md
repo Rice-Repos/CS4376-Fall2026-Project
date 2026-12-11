@@ -29,9 +29,10 @@ Each method returns `true` on success and `false` on failure.
 
 ## Build and run
 
-From the project root:
+From the repository root:
 
 ```bash
+cd LibraryCheckout
 javac -d out src/*.java
 java -cp out Main
 ```
